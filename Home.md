@@ -4,16 +4,16 @@ This repository contains the model code and external links needed to build the U
 
 ## Getting Started
 
-Before running the Land DA System, users should determine which of the four [levels of support](https://land-da.readthedocs.io/en/release-public-v1.1.0/TechnicalOverview.html#supported-systems-for-running-land-da) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). However, most users can take advantage of containers to operate Land DA on any system. 
+Before running the Land DA System, users should determine which of the four [levels of support](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/TechnicalOverview.html#supported-systems-for-running-land-da) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). However, most users can take advantage of containers to operate Land DA on any system. 
 
 Users will also need data to run an experiment. Sample data for the most recent release is publicly available via the [Land DA data bucket](https://noaa-ufs-land-da-pds.s3.amazonaws.com/index.html#current_land_da_release_data/). 
 
 ## Documentation and User Support
-The [UFS offline Land DA System User's Guide](https://land-da.readthedocs.io/en/release-public-v1.1.0/) has the most comprehensive information on the Land DA System. Users may need different versions of the User's Guide depending on their goals:
+The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) has the most comprehensive information on the Land DA System. Users may need different versions of the User's Guide depending on their goals:
 
 | Version | Description |
 | :---    | :--- |
-| [Release v1.1.0](https://land-da.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
+| [Release v1.1.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
 | [Develop Branch/Latest](https://land-da.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
 
 Users can also get expert help through the [GitHub Discussions](https://github.com/NOAA-EPIC/land-offline_workflow/discussions/categories/q-a) forum.
