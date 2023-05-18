@@ -13,7 +13,8 @@ The [UFS offline Land DA System User's Guide](https://land-da.readthedocs.io/en/
 
 | Version | Description |
 | :---    | :--- |
-| [Release v1.1.0](https://land-da.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
-| [Develop Branch/Latest](https://land-da.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
+| [Release v1.1.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
+| [Release v1.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.0.0/) | Documentation for the v1.0.0 release. |
+| [Develop Branch/Latest](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
 
 Users can also get expert help through the [GitHub Discussions](https://github.com/NOAA-EPIC/land-offline_workflow/discussions/categories/q-a) forum.
