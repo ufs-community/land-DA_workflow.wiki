@@ -17,4 +17,11 @@ The [UFS offline Land DA System User's Guide](https://land-da.readthedocs.io/en/
 | [Release v1.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.0.0/) | Documentation for the v1.0.0 release. |
 | [Develop Branch/Latest](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
 
+### **Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:**
+    
+    % git clone https://github.com/ufs-community/land-DA_workflow.git
+    % cd  land-DA_workflow
+    % git checkout develop (or tags)
+    % git submodule update --init --recursive
+
 Users can also get expert help through the [GitHub Discussions](https://github.com/NOAA-EPIC/land-offline_workflow/discussions/categories/q-a) forum.
