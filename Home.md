@@ -21,20 +21,20 @@ The locations of pre-staged data on Hera and Orion:
 
 For example, on Hera, users can follow:
 
-     mkdir /path/to/landda
-     cd /path/to/landda
-     export LANDDAROOT=`pwd`
-     ln -s  /scratch1/NCEPDEV/nems/role.epic/landda/inputs . 
-     git clone -b release/public-v1.1.0 --recursive https://github.com/ufs-community/land-DA_workflow.git
-     cd $LANDDAROOT/land-DA_workflow
-     module use modulefiles
-     module load landda_hera.intel 
-     mkdir build
-     cd build
-     ecbuild ..
-     make -j 8
-     cd ..
-     ./do_submit_cycle.sh settings_DA_cycle_gdas
+    % mkdir /path/to/landda
+    % cd /path/to/landda
+    % export LANDDAROOT=`pwd`
+    % ln -s  /scratch1/NCEPDEV/nems/role.epic/landda/inputs . 
+    % git clone -b release/public-v1.1.0 --recursive https://github.com/ufs-community/land-DA_workflow.git
+    % cd $LANDDAROOT/land-DA_workflow
+    % module use modulefiles
+    % module load landda_hera.intel 
+    % mkdir build
+    % cd build
+    % ecbuild ..
+    % make -j 8
+    % cd ..
+    % ./do_submit_cycle.sh settings_DA_cycle_gdas
 
 Note that before submitting a job, users may need to navigate back to the `land-DA_workflow` and check that the account/partition is correct in `submit_cycle.sh` and comment out line 5 in `settings_DA_cycle_gdas`.
 
@@ -52,15 +52,15 @@ On most NOAA RDHPCS systems, a container named `ubuntu20.04-intel-ue-landda-v1.1
 
 For example, on Hera, users can follow:
 
-     mkdir /path/to/landda
-     cd /path/to/landda
-     export img=/scratch1/NCEPDEV/nems/role.epic/containers/ubuntu20.04-intel-ue-landda-v1.1.0.img
-     ln -s /scratch1/NCEPDEV/nems/role.epic/landda/inputs .
-     module load intel/2022.1.2 impi/2022.1.2
-     singularity exec -H $PWD $img cp -r /opt/land-DA_workflow .
-     cd land-DA_workflow/
-     sed -i 's|hera.internal|hera.sing|g' settings_DA_cycle_gdas
-     source do_submit_test.sh
+    % mkdir /path/to/landda
+    % cd /path/to/landda
+    % export img=/scratch1/NCEPDEV/nems/role.epic/containers/ubuntu20.04-intel-ue-landda-v1.1.0.img
+    % ln -s /scratch1/NCEPDEV/nems/role.epic/landda/inputs .
+    % module load intel/2022.1.2 impi/2022.1.2
+    % singularity exec -H $PWD $img cp -r /opt/land-DA_workflow .
+    % cd land-DA_workflow/
+    % sed -i 's|hera.internal|hera.sing|g' settings_DA_cycle_gdas
+    % source do_submit_test.sh
 
 Note that before submitting a job, users may need to navigate back to the `land-DA_workflow` and check that the account/partition is correct in `submit_cycle.sh`. For Orion and Jet, users can still follow the above steps and only need to check that the `BASELINE` option is correct in `settings_DA_cycle_gdas`. The correct baselines for Orion/Jet are `orion.sing` and 'jet.sing', respectively. 
 
@@ -68,17 +68,17 @@ Note that before submitting a job, users may need to navigate back to the `land-
 
 Users can build and run Land DA on NOAA Cloud systems (i.e., GCP, AWS, and Azure). For example, on GCP, users can follow:
 
-     sudo systemctl start docker
-     mkdir /path/to/landda
-     cd /path/to/landda 
-     export img=/contrib/EPIC/containers/ubuntu20.04-intel-ue-landda-v1.1.0.img
-     ln -s /contrib/EPIC/landda/inputs .
-     module load intel/2022.1.2 impi/2022.1.2
-     singularity exec -H $PWD $img cp -r /opt/land-DA_workflow .
-     cd land-DA_workflow/
-     sed -i 's|hera.internal|gcp.sing|g' settings_DA_cycle_gdas
-     export USE_SINGULARITY=yes
-     source do_submit_test.sh
+    % sudo systemctl start docker
+    % mkdir /path/to/landda
+    % cd /path/to/landda 
+    % export img=/contrib/EPIC/containers/ubuntu20.04-intel-ue-landda-v1.1.0.img
+    % ln -s /contrib/EPIC/landda/inputs .
+    % module load intel/2022.1.2 impi/2022.1.2
+    % singularity exec -H $PWD $img cp -r /opt/land-DA_workflow .
+    % cd land-DA_workflow/
+    % sed -i 's|hera.internal|gcp.sing|g' settings_DA_cycle_gdas
+    % export USE_SINGULARITY=yes
+    % source do_submit_test.sh
 
 Note that before submitting a job, users may need to navigate back to the `land-DA_workflow` and check that the account/partition is correct in `submit_cycle.sh`.
 For AWS and Azure, users can still follow the above steps and only need to check that the `BASELINE` option is correct in `settings_DA_cycle_gdas`. The correct baselines for AWS/Azure are `aws.sing` and 'azure.sing', respectively. 
