@@ -9,7 +9,7 @@ Before running the Land DA System, users should determine which of the four [lev
 Users will also need data to run an experiment. Sample data for the most recent release is publicly available via the [Land DA data bucket](https://noaa-ufs-land-da-pds.s3.amazonaws.com/index.html#current_land_da_release_data/). 
 
 ## Documentation and User Support
-The [UFS offline Land DA System User's Guide](https://land-da.readthedocs.io/en/release-public-v1.0.0/) has the most comprehensive information on the Land DA System. Users may need different versions of the User's Guide depending on their goals:
+The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) has the most comprehensive information on the Land DA System. Users may need different versions of the User's Guide depending on their goals:
 
 | Version | Description |
 | :---    | :--- |
