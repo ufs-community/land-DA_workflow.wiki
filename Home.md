@@ -1,6 +1,6 @@
 # Welcome to the UFS offline Land Data Assimilation (DA) System Wiki!
 
-This repository contains the model code and external links needed to build the UFS offline Land DA System. The system includes a user-friendly workflow (land-offline_workflow) that combines the Noah-MP land surface model (LSM) with data assimilation capabilities. 
+This repository contains the model code and external links needed to build the UFS offline Land DA System. The system includes a user-friendly workflow (land-offline_workflow) combining the Noah-MP land surface model (LSM) and data assimilation capabilities. 
 
 ## Getting Started
 
@@ -16,8 +16,6 @@ The locations of pre-staged data on Hera and Orion:
 | :---    | :--- |
 | Hera | /scratch1/NCEPDEV/nems/role.epic/landda/inputs |
 | Orion | /work/noaa/epic-ps/role-epic-ps/landda/inputs |
-| Jet | /mnt/lfs4/HFIP/hfv3gfs/role.epic/landda/inputs |
-| Cheyenne | /glade/work/epicufsrt/contrib/landda/inputs |
 
 For example, on Hera, users can follow:
 
@@ -36,7 +34,7 @@ For example, on Hera, users can follow:
     % cd ..
     % ./do_submit_cycle.sh settings_DA_cycle_gdas
 
-Note that before submitting a job, users may need to navigate back to the `land-DA_workflow` and check that the account/partition is correct in `submit_cycle.sh` and comment out line 5 in `settings_DA_cycle_gdas`.
+Before submitting a job, users may need to navigate back to the `land-DA_workflow` and check that the account/partition is correct in `submit_cycle.sh` and comment out line 5 in `settings_DA_cycle_gdas`.
 
 ### Using a Singularity Container
 
@@ -91,6 +89,22 @@ The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedo
 | [Release v1.1.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
 | [Release v1.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.0.0/) | Documentation for the v1.0.0 release. |
 | [Develop Branch/Latest](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
+
+## Hierarchical Repository Structure
+
+The UFS-offline-Land-DA repository contains several subrepositories. It contains land-DA_update, ufs-land-driver, and land-vector2tile. Each of these components has its own repository. All the repositories are currently in GitHub with public access to the broad community. Below is the UFS-offline-Land-DA hierarchical repository structure:
+
+
+| Hierarchy of repositories        |      Authoritative repo URL      |
+| :--- | :--- |
+|UFS-offline-Land-DA        |              [https://github.com/ufs-community/land-DA_workflow](https://github.com/ufs-community/land-DA_workflow)|
+|\|── land-DA_update        |              [https://github.com/ufs-community/land-DA/](https://github.com/ufs-community/land-DA/)|
+|     └──land-apply_jedi_incr                |              [https://github.com/NOAA-PSL/land-apply_jedi_incr](https://github.com/NOAA-PSL/land-apply_jedi_incr) |
+|\|── ufs-land-driver | [https://github.com/NOAA-EMC/ufs-land-driver](https://github.com/NOAA-EMC/ufs-land-driver) |
+|      └── ccpp-physics|           [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
+|\|── land-vector2tile       |      [https://github.com/NOAA-PSL/land-vector2tile](https://github.com/NOAA-PSL/land-vector2tile)|
+
+In the table, the left column shows the component names and the right column shows the component authoritative repositories. The UFS-offline-Land-DA currently uses git submodule to manage the sub-components. 
 
 ### **Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:**
     
