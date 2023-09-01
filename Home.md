@@ -113,4 +113,4 @@ In the table, the left column shows the component names and the right column sho
     % git checkout develop (or tags)
     % git submodule update --init --recursive
 
-Users can also get expert help through the [GitHub Discussions](https://github.com/NOAA-EPIC/land-offline_workflow/discussions/categories/q-a) forum.
+Users can also get expert help through the [GitHub Discussions](https://github.com/ufs-community/land-DA_workflow/discussions/categories/q-a) forum.
