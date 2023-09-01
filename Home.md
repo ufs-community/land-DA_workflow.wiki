@@ -4,7 +4,7 @@ This repository contains the model code and external links needed to build the U
 
 ## Getting Started
 
-Before running the Land DA System, users should determine which of the four [levels of support](https://land-da.readthedocs.io/en/release-public-v1.1.0/TechnicalOverview.html#supported-systems-for-running-land-da) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). However, most users can take advantage of containers to operate Land DA on any system. 
+Before running the Land DA System, users should determine which of the four [levels of support](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/TechnicalOverview.html#supported-systems-for-running-land-da) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). However, most users can take advantage of containers to operate Land DA on any system. 
 
 Users will also need data to run an experiment. Sample data for the most recent release is publicly available via the [Land DA data bucket](https://noaa-ufs-land-da-pds.s3.amazonaws.com/index.html#current_land_da_release_data/). 
 
@@ -92,19 +92,19 @@ The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedo
 
 ## Hierarchical Repository Structure
 
-The UFS-offline-Land-DA repository contains several subrepositories. It contains land-DA_update, ufs-land-driver, and land-vector2tile. Each of these components has its own repository. All the repositories are currently in GitHub with public access to the broad community. Below is the UFS-offline-Land-DA hierarchical repository structure:
+The UFS `land-DA_workflow` repository contains several subrepositories. It contains `land-DA`, `ufs-land-driver`, and `land-vector2tile`. Each of these components has its own repository. All the repositories are currently in GitHub with public access to the broad community. Below is the UFS offline Land DA System hierarchical repository structure:
 
 
 | Hierarchy of repositories        |      Authoritative repo URL      |
 | :--- | :--- |
-|UFS-offline-Land-DA        |              [https://github.com/ufs-community/land-DA_workflow](https://github.com/ufs-community/land-DA_workflow)|
-|\|── land-DA_update        |              [https://github.com/ufs-community/land-DA/](https://github.com/ufs-community/land-DA/)|
-|     └──land-apply_jedi_incr                |              [https://github.com/NOAA-PSL/land-apply_jedi_incr](https://github.com/NOAA-PSL/land-apply_jedi_incr) |
+|UFS land-DA_workflow        |              [https://github.com/ufs-community/land-DA_workflow](https://github.com/ufs-community/land-DA_workflow)|
+|\|── land-DA        |              [https://github.com/ufs-community/land-DA/](https://github.com/ufs-community/land-DA/)|
+|          └──land-apply_jedi_incr                |              [https://github.com/NOAA-PSL/land-apply_jedi_incr](https://github.com/NOAA-PSL/land-apply_jedi_incr) |
 |\|── ufs-land-driver | [https://github.com/NOAA-EMC/ufs-land-driver](https://github.com/NOAA-EMC/ufs-land-driver) |
-|      └── ccpp-physics|           [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
+|          └── ccpp-physics|           [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
 |\|── land-vector2tile       |      [https://github.com/NOAA-PSL/land-vector2tile](https://github.com/NOAA-PSL/land-vector2tile)|
 
-In the table, the left column shows the component names and the right column shows the component authoritative repositories. The UFS-offline-Land-DA currently uses git submodule to manage the sub-components. 
+In the table, the left column shows the component names and the right column shows the component authoritative repositories. The UFS offline Land DA System currently uses git submodules to manage the subcomponents. 
 
 ### **Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:**
     
