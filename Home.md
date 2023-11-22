@@ -1,19 +1,36 @@
 # Welcome to the UFS offline Land Data Assimilation (DA) System Wiki!
 
-This repository contains the model code and external links needed to build the UFS offline Land DA System. The system includes a user-friendly workflow (land-offline_workflow) that combines the Noah-MP land surface model (LSM) with data assimilation capabilities. 
+This repository contains the model code and external links needed to build the UFS offline Land DA System. The system includes a user-friendly workflow (land-DA_workflow) combining the Noah-MP land surface model (LSM) and data assimilation capabilities. 
 
 ## Getting Started
 
-Before running the Land DA System, users should determine which of the four [levels of support](https://land-da.readthedocs.io/en/release-public-v1.0.0/TechnicalOverview.html#supported-systems-for-running-land-da) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). However, most users can take advantage of containers to operate Land DA on any system. 
-
-Users will also need data to run an experiment. Sample data for the most recent release is publicly available via the [Land DA data bucket](https://noaa-ufs-land-da-pds.s3.amazonaws.com/index.html#current_land_da_release_data/). 
-
+The [Getting Started](https://github.com/ufs-community/land-DA_workflow/wiki/Getting-Started) page contains information on how to build and run the Land DA System. It also includes information on supported systems and data locations.
+ 
 ## Documentation and User Support
-The [UFS offline Land DA System User's Guide](https://land-da.readthedocs.io/en/release-public-v1.0.0/) has the most comprehensive information on the Land DA System. Users may need different versions of the User's Guide depending on their goals:
 
-| Version | Description |
-| :---    | :--- |
-| [Release v1.0.0](https://land-da.readthedocs.io/en/release-public-v1.0.0/) | Documentation for the v1.0.0 release. |
-| [Develop Branch/Latest](https://land-da.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
+The [Documentation and User Support](https://github.com/ufs-community/land-DA_workflow/wiki/Documentation-and-User-Support) page provides links to the User's Guide, Q&A forums, and learning materials. 
 
-Users can also get expert help through the [GitHub Discussions](https://github.com/NOAA-EPIC/land-offline_workflow/discussions/categories/q-a) forum.
+## Hierarchical Repository Structure
+
+The UFS `land-DA_workflow` repository contains several subrepositories. It contains `land-DA`, `ufs-land-driver`, and `land-vector2tile`. Each of these components has its own repository. All the repositories are currently in GitHub with public access to the broad community. Below is the UFS offline Land DA System hierarchical repository structure:
+
+
+| Hierarchy of repositories        |      Authoritative repo URL      |
+| :--- | :--- |
+|UFS land-DA_workflow        |              [https://github.com/ufs-community/land-DA_workflow](https://github.com/ufs-community/land-DA_workflow)|
+|\|── land-DA        |              [https://github.com/ufs-community/land-DA/](https://github.com/ufs-community/land-DA/)|
+|          └──land-apply_jedi_incr                |              [https://github.com/NOAA-PSL/land-apply_jedi_incr](https://github.com/NOAA-PSL/land-apply_jedi_incr) |
+|\|── ufs-land-driver | [https://github.com/NOAA-EMC/ufs-land-driver](https://github.com/NOAA-EMC/ufs-land-driver) |
+|          └── ccpp-physics|           [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
+|\|── land-vector2tile       |      [https://github.com/NOAA-PSL/land-vector2tile](https://github.com/NOAA-PSL/land-vector2tile)|
+
+In the table, the left column shows the component names and the right column shows the component authoritative repositories. The UFS offline Land DA System currently uses git submodules to manage the subcomponents. 
+
+### **Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:**
+    
+    % git clone https://github.com/ufs-community/land-DA_workflow.git
+    % cd  land-DA_workflow
+    % git checkout develop (or tags)
+    % git submodule update --init --recursive
+
+Users can also get expert help through the [GitHub Discussions](https://github.com/ufs-community/land-DA_workflow/discussions/categories/q-a) forum.
