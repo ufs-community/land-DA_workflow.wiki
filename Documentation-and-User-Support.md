@@ -15,3 +15,12 @@ The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedo
 ### Learning Materials 
 
 The Earth Prediction Innovation Center (EPIC) website includes [Technical FAQs](https://epic.noaa.gov/technical-faqs/) and [Tutorials](https://epic.noaa.gov/tutorials/) that can help users get started with UFS applications. 
+
+### Check Out the Code 
+
+Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
+    
+    % git clone https://github.com/ufs-community/land-DA_workflow.git
+    % cd  land-DA_workflow
+    % git checkout develop (or tags)
+    % git submodule update --init --recursive
