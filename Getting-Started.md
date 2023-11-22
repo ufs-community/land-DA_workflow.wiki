@@ -65,7 +65,7 @@ Users will also need data to run an experiment. Sample data for the most recent 
    2. Using a Singularity Container
 
       Users who do not have access to Hera or Orion can run the Land DA workflow in a container. On most NOAA RDHPCS systems, a container 
-      named `ubuntu20.04-intel-ue-landda-v1.1.0.img` has already been built, and users may access the container at the locations:
+      named `ubuntu20.04-intel-ue-landda-v1.1.0.img` has already been built, and users may access the container at the following locations:
 
       | Machine | File Location |
       | :---    | :--- |
