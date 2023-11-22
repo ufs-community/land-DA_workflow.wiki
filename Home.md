@@ -15,7 +15,7 @@ The locations of pre-staged data on Hera and Orion:
 | Platform | Data Location |
 | :---    | :--- |
 | Hera | /scratch1/NCEPDEV/nems/role.epic/landda/inputs |
-| Orion | /work/noaa/epic-ps/role-epic-ps/landda/inputs |
+| Orion | /work/noaa/epic/role-epic/landda/inputs |
 
 For example, on Hera, users can follow:
 
