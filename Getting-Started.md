@@ -43,7 +43,7 @@ Users will also need data to run an experiment. Sample data for the most recent 
       % module load landda_<platform>.intel 
       ```
 
-      where <platform> is `hera` or `orion`.
+      where `<platform>` is `hera` or `orion`.
 
       Then, build the Land DA System:
 
