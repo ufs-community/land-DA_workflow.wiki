@@ -82,13 +82,8 @@ Note that before submitting a job, users may need to navigate back to the `land-
 For AWS and Azure, users can still follow the above steps and only need to check that the `BASELINE` option is correct in `settings_DA_cycle_gdas`. The correct baselines for AWS/Azure are `aws.sing` and 'azure.sing', respectively. 
  
 ## Documentation and User Support
-The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) has the most comprehensive information on the Land DA System. Users may need different versions of the User's Guide depending on their goals:
 
-| Version | Description |
-| :---    | :--- |
-| [Release v1.1.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
-| [Release v1.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.0.0/) | Documentation for the v1.0.0 release. |
-| [Develop Branch/Latest](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
+The [Documentation and User Support](https://github.com/ufs-community/land-DA_workflow/wiki/Documentation-and-User-Support) page provides links to the User's Guide, Q&A forums, and learning materials. 
 
 ## Hierarchical Repository Structure
 
