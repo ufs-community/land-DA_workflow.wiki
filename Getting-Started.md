@@ -1,6 +1,6 @@
 ## Levels of Support
 
-Before running the Land DA System, users should determine which of the four [levels of support](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/TechnicalOverview.html#supported-systems-for-running-land-da) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). However, most users can take advantage of containers to operate Land DA on any system. 
+Before running the Land DA System, users should determine which of the four [levels of support](https://land-da-workflow.readthedocs.io/en/develop/TechnicalOverview.html#supported-systems-for-running-land-da) is applicable to their system. Generally, Level 1 & 2 systems are restricted to those with access through NOAA and its affiliates. These systems are named (e.g., Hera, Orion, Cheyenne). However, most users can take advantage of containers to operate Land DA on any system. 
 
 ## Get Data
 
