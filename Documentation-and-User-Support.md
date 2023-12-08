@@ -8,6 +8,7 @@ The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedo
 
 | Version | Description |
 | :---    | :--- |
+| [Release v1.2.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.2.0/) | Documentation for the v1.2.0 release. |
 | [Release v1.1.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
 | [Release v1.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.0.0/) | Documentation for the v1.0.0 release. |
 | [Develop Branch/Latest](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
