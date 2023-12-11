@@ -13,3 +13,7 @@ The [Documentation and User Support](https://github.com/ufs-community/land-DA_wo
 ## Developer Information
 
 The [Developer Information](https://github.com/ufs-community/land-DA_workflow/wiki/Developer-Information) page includes information on the hierarchical repository structure, developer support, and (coming soon!) testing. 
+
+## Releases
+The latest release of the Land DA System is v1.2.0. See the [Releases](https://github.com/ufs-community/land-DA_workflow/releases) page for more information on current and past releases. 
+
