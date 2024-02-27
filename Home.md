@@ -4,15 +4,15 @@ This repository contains the model code and external links needed to build the U
 
 ## Getting Started
 
-The [Getting Started](https://github.com/ufs-community/land-DA_workflow/wiki/Getting-Started) page contains information on how to build and run the Land DA System. It also includes information on supported systems and data locations.
+The [Getting Started](https://github.com/ufs-community/land-DA_workflow/wiki/Getting-Started) page contains information on supported systems and data locations. It also points users to instructions for building and running the Land DA System.
  
 ## Documentation and User Support
 
-The [Documentation and User Support](https://github.com/ufs-community/land-DA_workflow/wiki/Documentation-and-User-Support) page provides links to the User's Guide, Q&A forums, and learning materials. 
+The [Documentation and User Support](https://github.com/ufs-community/land-DA_workflow/wiki/Documentation-and-User-Support) page provides links to the User's Guide, technical/scientific documentation, Q&A forums, and learning materials. 
 
 ## Developer Information
 
-The [Developer Information](https://github.com/ufs-community/land-DA_workflow/wiki/Developer-Information) page includes information on the hierarchical repository structure, developer support, and (coming soon!) testing. 
+The [Developer Information](https://github.com/ufs-community/land-DA_workflow/wiki/Developer-Information) page includes information on the hierarchical repository structure, developer support, and testing. 
 
 ## Releases
 The latest release of the Land DA System is v1.2.0. See the [Releases](https://github.com/ufs-community/land-DA_workflow/releases) page for more information on current and past releases. 
