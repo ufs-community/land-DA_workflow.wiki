@@ -4,14 +4,16 @@
 The Land DA System’s [GitHub Discussions](https://github.com/ufs-community/land-DA_workflow/discussions/categories/q-a) forum provides online support for UFS users and developers to post questions and exchange information. When users encounter difficulties running the workflow, this is the place to post! Users can expect an initial response within two business days. Read our [Q&A Posting Guidelines](https://github.com/ufs-community/land-DA_workflow/discussions/30) before posting for a more efficient resolution to your questions. 
 
 ### Documentation
-The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedocs.io/en/latest) has the most comprehensive information on the Land DA System. Users may need different versions of the User's Guide depending on their goals:
+The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedocs.io/en/latest) has the most comprehensive information on how to run the Land DA System. Users may need different versions of the User's Guide depending on their goals:
 
 | Version | Description |
 | :---    | :--- |
-| [Release v1.2.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.2.0/) | Documentation for the v1.2.0 release. |
+| [Release v1.2.0 (latest)](https://land-da-workflow.readthedocs.io/en/release-public-v1.2.0/) | Documentation for the v1.2.0 release. |
 | [Release v1.1.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
 | [Release v1.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.0.0/) | Documentation for the v1.0.0 release. |
-| [Develop Branch/Latest](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
+| [Develop Branch](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
+
+To understand the underlying science of the Noah-MP model, see the [Community Noah-MP Land Surface Modeling System Technical Description Version 5.0](https://opensky.ucar.edu/islandora/object/technotes:599). 
 
 ### Learning Materials 
 
