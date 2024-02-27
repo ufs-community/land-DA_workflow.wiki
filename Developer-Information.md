@@ -6,7 +6,7 @@ The UFS `land-DA_workflow` repository contains several subrepositories: `land-DA
 
 ## Testing 
 
-Coming Soon!
+For information in testing the Land DA workflow, refer to the [_Testing_ chapter](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/TestingLandDA.html) in the Land DA User's Guide.
 
 ## Developer Support
 
