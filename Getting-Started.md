@@ -8,8 +8,8 @@ Users will also need data to run an experiment. Sample data for the most recent 
 
 | Platform | Data Location |
 | :---    | :--- |
-| Hera | /scratch1/NCEPDEV/nems/role.epic/landda/inputs |
-| Orion | /work/noaa/epic/role-epic/landda/inputs |
+| Hera | /scratch2/NAGAPE/epic/UFS_Land-DA/inputs |
+| Orion | /work/noaa/epic/UFS_Land-DA/inputs |
 
 ## Steps for Building and Running Land DA
 
