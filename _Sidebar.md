@@ -6,4 +6,4 @@
 
 ### [Developer Information](Developer-Information)
 
-### [Releases](releases)
+### [Releases](https://github.com/ufs-community/land-DA_workflow/releases)
