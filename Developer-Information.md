@@ -1,6 +1,6 @@
 ## Hierarchical Repository Structure
 
-The UFS `land-DA_workflow` repository contains several subrepositories, including `land-DA`, `ufs-land-driver-emc-dev`, and `land-vector2tile`. Each of these components has its own repository. All the repositories are publicly available in GitHub. Below is the UFS offline Land DA System hierarchical repository structure:
+The UFS `land-DA_workflow` repository includes a land component and a DA increment component. Each of these components has its own repository. All the repositories are publicly available in GitHub. Below is the UFS offline Land DA System hierarchical repository structure:
 
 <img src='LandDARepositoryStructure.png' width='75%'>
 
