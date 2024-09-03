@@ -21,7 +21,7 @@ To understand the underlying science of the Noah-MP model, see the [Community No
 
 ### Learning Materials 
 
-The Earth Prediction Innovation Center (EPIC) website includes [Technical FAQs](https://epic.noaa.gov/technical-faqs/) and [Tutorials](https://epic.noaa.gov/tutorials/) that can help users get started with UFS applications. 
+The Earth Prediction Innovation Center (EPIC) website includes [Technical FAQs](https://epic.noaa.gov/technical-faqs/) and [Training Resources](https://epic.noaa.gov/training-resources/) that can help users get started with UFS applications. In particular, user may find the recent [Land DA Workflow Demo](https://epic.noaa.gov/training-resources/?playlist=afde205&video=e712beb) helpful. 
 
 ### Check Out the Code 
 
