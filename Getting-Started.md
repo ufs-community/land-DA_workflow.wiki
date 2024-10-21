@@ -14,5 +14,5 @@ Users will need data to run an experiment. Sample data for the most recent (v1.2
 ## Steps for Building and Running Land DA
 
 Refer to the [Land DA User's Guide](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/index.html) for the most up-to-date information on running the Land DA System. Instructions differ slightly depending on whether the user is working:
-* On a [Level 1 system](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/BuildRunLandDA.html) (i.e., Hera, Orion, or Hercules) or 
+* On a [Level 1 system](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/BuildRunLandDA.html) (e.g., Hera, Orion) or 
 * In a [container](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/Container.html)
