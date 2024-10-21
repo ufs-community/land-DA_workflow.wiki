@@ -11,7 +11,7 @@ For information on testing the Land DA workflow, refer to the [_Testing_ chapter
 ## Developer Support
 
 ### Questions
-Users can get expert help through the [GitHub Discussions](https://github.com/ufs-community/land-DA_workflow/discussions/categories/q-a) forum.
+Users and developers can get expert help through the [GitHub Discussions](https://github.com/ufs-community/land-DA_workflow/discussions/categories/q-a) forum.
 
 ### Reporting Bugs
 
