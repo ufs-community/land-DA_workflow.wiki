@@ -12,7 +12,7 @@ The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedo
 | Version | Description |
 | :---    | :--- |
 | [Develop Branch](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
-| [Release v2.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v2.0.0/) (link not yet active)| Documentation for the v2.0.0 release (coming Oct. 30, 2024!). |
+| [Release v2.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v2.0.0/) | Documentation for the v2.0.0 release. |
 | [Release v1.2.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.2.0/) | Documentation for the v1.2.0 release. |
 | [Release v1.1.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
 
