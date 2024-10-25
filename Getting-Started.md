@@ -4,7 +4,7 @@ Before running the Land DA System, users should determine which of the four [lev
 
 ## Get Data
 
-Users will need data to run an experiment. Sample data for the most recent (v1.2.0) release is publicly available via the [Land DA data bucket](https://registry.opendata.aws/noaa-ufs-land-da/). Data is also prestaged on Level 1 systems (Hera, Orion, and Hercules) at the following locations: 
+Users will need data to run an experiment. Sample data for the most recent (v2.0.0) release is publicly available via the [Land DA data bucket](https://registry.opendata.aws/noaa-ufs-land-da/). Data is also prestaged on Level 1 systems (Hera, Orion, and Hercules) at the following locations: 
 
 | Platform | Data Location |
 | :---    | :--- |
