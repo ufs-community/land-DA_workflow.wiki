@@ -1,6 +1,6 @@
-# Welcome to the UFS Offline Land Data Assimilation (DA) System Wiki!
+# Welcome to the UFS Land Data Assimilation (DA) System Wiki!
 
-This repository contains the model code and external links needed to build the UFS offline Land DA System. The system includes a user-friendly workflow (land-DA_workflow) that combines the Noah-MP land surface model (LSM) with data assimilation capabilities. 
+This repository contains the model code and external links needed to build the UFS Land DA System. The system includes a user-friendly workflow (land-DA_workflow) that combines the Noah-MP land surface model (LSM) with data assimilation capabilities. 
 
 ## Getting Started
 
