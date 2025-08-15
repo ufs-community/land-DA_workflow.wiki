@@ -22,7 +22,7 @@ Container | intel-oneapi-compilers/2021.10.0 | intel-oneapi-mpi/2021.9.0 | /opt/
 
 \* Requires NOAA CAC or username/password access 
 
-## Support Level 2-4
+## Support Levels 2-4
 
-On non-Level 1 platforms, the Land DA System can be [run within a container](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/Container.html#container) that includes the prerequisite software; otherwise, the required libraries will need to be installed as part of the Land DA build process. Once these prerequisite libraries are installed, Land DA should build and run successfully. However, users may need to perform additional troubleshooting on Level 3 or 4 systems since little or no pre-release testing has been conducted on these systems. Currently, the Land DA System is not supported on Level 2-4 systems except via container.
+On non-Level 1 platforms, the Land DA System can be [run within a container](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/Container.html#container) that includes the prerequisite software; otherwise, the required libraries will need to be installed as part of the Land DA build process. Once these prerequisite libraries are installed, Land DA should build and run successfully. However, users may need to perform additional troubleshooting on Level 3 or 4 systems since little or no pre-release testing has been conducted on these systems. Currently, the Land DA System is not supported on Level 2-4 systems except via a container.
 
