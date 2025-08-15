@@ -20,35 +20,9 @@ Hercules | intel/2021.9.0 | impi/2021.9.0 | /work/noaa/epic/role-epic/spack-stac
 Gaea-C6 | intel/2023.2.0 | mpich/8.1.29 | /ncrc/proj/epic/spack-stack/c6/spack-stack-1.6.0/envs/fms-2024.01/install/modulefiles/Core | /gpfs/f6/bil-fire8/world-shared/UFS_Land-DA_v2.1/jedi_bundle_sync
 Container | intel-oneapi-compilers/2021.10.0 | intel-oneapi-mpi/2021.9.0 | /opt/spack-stack/spack-stack-1.6.0/envs/unified-env/install/modulefiles/Core (inside the container) | /opt/jedi-bundle (inside the container)
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+\* Requires NOAA CAC or username/password access 
 
-\* Requires NOAA CAC or username/password access
+## Support Level 2-4
 
-Please note that although Jet modulefiles are still present, Jet is no longer supported by EPIC. 
+On non-Level 1 platforms, the Land DA System can be [run within a container](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/Container.html#container) that includes the prerequisite software; otherwise, the required libraries will need to be installed as part of the Land DA build process. Once these prerequisite libraries are installed, Land DA should build and run successfully. However, users may need to perform additional troubleshooting on Level 3 or 4 systems since little or no pre-release testing has been conducted on these systems. Currently, the Land DA System is not supported on Level 2-4 systems except via container.
 
-## Support Level 2:  Configurable Platforms
-
-Configurable platforms are platforms where HPC-Stack or spack-stack are not available in a centralized location but are expected to install successfully. Applications and models are expected to build and run once the required software stack is built. Users must have access to these systems in order to use them.  
-
-| Platform            | Compilers used          | System Documentation                                                |
-|---------------------|-------------------------|---------------------------------------------------------------------|
-|           |             |                        |
-
-## Support Level 3:  Limited Test Platforms
-
-On limited-test platforms, the required libraries and the model are built, but only limited testing has been done with running the model.
- 
-| Platform                          | Compilers used                      | MPI |
-|-----------------------------------|-------------------------------------|-----|
-|                                   |                                     |     |
-
-
-
-## Support Level 4:  Build Only Platforms
-
-On build-only platforms, the required libraries and model are built, but there has been no further testing.
-| Platform                  | Compilers used                        |
-|---------------------------|---------------------------------------|
-|                           |                                       |
