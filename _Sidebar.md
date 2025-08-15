@@ -2,6 +2,8 @@
 
 ### [Getting Started](getting-started)
 
+### [Supported Platforms and Compilers](Supported Platforms and Compilers)
+
 ### [Documentation and User Support](Documentation-and-User-Support)
 
 ### [Developer Information](Developer-Information)
