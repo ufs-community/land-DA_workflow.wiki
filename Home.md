@@ -5,6 +5,11 @@ This repository contains the model code and external links needed to build the U
 ## Getting Started
 
 The [Getting Started](https://github.com/ufs-community/land-DA_workflow/wiki/Getting-Started) page contains information on supported systems and data locations. It also points users to instructions for building and running the Land DA System.
+
+## Contact Us
+
+- **Lead Code Manager:** Chan-Hoo Jeon (chan-hoo.jeon@noaa.gov)
+- **User Support:** Joshua Kublnick (post questions under [Discussions](https://github.com/ufs-community/land-DA_workflow/discussions/categories/q-a) or email support.epic@noaa.gov)
  
 ## Documentation and User Support
 
