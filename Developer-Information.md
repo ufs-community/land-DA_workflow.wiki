@@ -6,7 +6,7 @@ The UFS `land-DA_workflow` repository includes a land component and a DA increme
 
 ## Testing 
 
-For information on testing the Land DA workflow, refer to the [_Testing_ chapter](https://land-da-workflow.readthedocs.io/en/develop/BuildingRunningTesting/TestingLandDA.html) in the Land DA User's Guide.
+For information on testing the Land DA workflow, refer to the [_Testing_ chapter](https://land-da-workflow.readthedocs.io/en/release-public-v3.0.0/BuildingRunningTesting/TestingLandDA.html) in the Land DA User's Guide.
 
 ## Developer Support
 
