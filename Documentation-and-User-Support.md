@@ -7,11 +7,12 @@ The Land DA System’s [GitHub Discussions](https://github.com/ufs-community/lan
 
 #### User's Guide
 
-The [UFS offline Land DA System User's Guide](https://land-da-workflow.readthedocs.io/en/develop/) has the most comprehensive information on how to run the Land DA System. Users may need different versions of the User's Guide depending on their goals:
+The [UFS Land DA System User's Guide](https://land-da-workflow.readthedocs.io/en/develop/) has the most comprehensive information on how to run the Land DA System. Users may need different versions of the User's Guide depending on their goals:
 
 | Version | Description |
 | :---    | :--- |
 | [Develop Branch](https://land-da-workflow.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
+| [Release v3.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v3.0.0/) | Documentation for the v3.0.0 release. |
 | [Release v2.0.0](https://land-da-workflow.readthedocs.io/en/release-public-v2.0.0/) | Documentation for the v2.0.0 release. |
 | [Release v1.2.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.2.0/) | Documentation for the v1.2.0 release. |
 | [Release v1.1.0](https://land-da-workflow.readthedocs.io/en/release-public-v1.1.0/) | Documentation for the v1.1.0 release. |
